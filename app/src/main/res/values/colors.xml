@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="primario">#0F6E56</color>
+    <color name="primario_claro">#E1F5EE</color>
+    <color name="primario_suave">#9FE1CB</color>
+    <color name="fondo">#F7FAFA</color>
+    <color name="borde">#D3D1C7</color>
+    <color name="texto">#2C2C2A</color>
+    <color name="texto_suave">#5F5E5A</color>
+    <color name="aviso_fondo">#FAEEDA</color>
+    <color name="aviso_texto">#633806</color>
+    <color name="glioma">#185FA5</color>
+    <color name="glioma_claro">#E6F1FB</color>
+    <color name="glioma_texto">#0C447C</color>
+    <color name="meningioma">#BA7517</color>
+    <color name="meningioma_claro">#FAEEDA</color>
+    <color name="meningioma_texto">#633806</color>
+    <color name="sin_tumor">#3B6D11</color>
+    <color name="sin_tumor_claro">#EAF3DE</color>
+    <color name="sin_tumor_texto">#27500A</color>
+    <color name="pituitario">#A32D2D</color>
+    <color name="pituitario_claro">#FCEBEB</color>
+    <color name="pituitario_texto">#791F1F</color>
+</resources>

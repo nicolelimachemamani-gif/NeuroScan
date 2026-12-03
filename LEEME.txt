@@ -1,0 +1,41 @@
+NeuroScan MRI - App Android del prototipo
+==========================================
+
+Clasifica resonancias magnéticas cerebrales en: Glioma, Meningioma,
+Sin tumor y Tumor pituitario. Usa la CNN del trabajo (ya convertida a
+TensorFlow Lite y copiada en app/src/main/assets/cnn_tumores.tflite).
+Funciona sin internet.
+
+CÓMO ABRIRLO
+1. Descomprimir el zip en una carpeta sin tildes ni espacios raros
+   (por ejemplo C:\Proyectos\NeuroScanMRI).
+2. Android Studio -> File -> Open -> elegir la carpeta NeuroScanMRI.
+3. Esperar a que termine "Gradle sync" (la primera vez descarga
+   librerías, necesita internet y puede tardar varios minutos).
+   Si Android Studio ofrece actualizar el "Android Gradle Plugin",
+   se puede aceptar.
+4. Conectar el celular (depuración USB activada) y pulsar Run.
+
+GENERAR EL APK
+Build -> Build App Bundle(s) / APK(s) -> Build APK(s)
+Queda en: app/build/outputs/apk/debug/app-debug.apk
+
+COMPROBAR QUE PREDICE BIEN
+La carpeta imagenes_prueba tiene 10 imágenes. Pasarlas al celular y
+analizarlas con "Elegir de la galería". La app debe dar:
+
+  prueba_01  Glioma       100.0 %
+  prueba_02  Glioma       100.0 %
+  prueba_03  Glioma        99.2 %
+  prueba_04  Glioma        63.5 %
+  prueba_05  Meningioma    95.4 %
+  prueba_06  Meningioma    99.7 %
+  prueba_07  Meningioma    97.8 %
+  prueba_08  Sin tumor    100.0 %
+  prueba_09  Glioma       100.0 %  (error conocido: en realidad es sin tumor)
+  prueba_10  Sin tumor    100.0 %
+
+Si se reentrena el modelo en Colab, volver a exportar cnn_tumores.tflite
+(ver la guía) y reemplazarlo en app/src/main/assets.
+
+Trabajo académico - no es una herramienta de diagnóstico médico.
